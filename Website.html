@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maryam [Last Name] | Computer Systems Engineering</title>
+  <meta name="description" content="Portfolio of Maryam, computer systems engineering student and undergraduate researcher in machine learning and embedded systems.">
+  <style>
+    :root {
+      --purple-dark: #3b2667;
+      --purple: #6b4fa0;
+      --lavender: #b9a3e3;
+      --lavender-light: #efe8fb;
+      --bg: #faf7ff;
+      --text: #2a2238;
+      --muted: #6a6080;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--purple); }
+
+    /* Navigation */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(250, 247, 255, 0.95);
+      border-bottom: 1px solid var(--lavender-light);
+      display: flex; justify-content: center; gap: 1.5rem;
+      padding: 0.9rem 1rem; flex-wrap: wrap;
+    }
+    nav a { text-decoration: none; font-weight: 600; color: var(--purple-dark); }
+    nav a:hover { color: var(--purple); }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, var(--purple-dark), var(--purple) 60%, var(--lavender));
+      color: white; text-align: center; padding: 4.5rem 1.5rem 4rem;
+    }
+    header img.headshot {
+      width: 140px; height: 140px; border-radius: 50%;
+      border: 4px solid var(--lavender-light); object-fit: cover;
+      margin-bottom: 1rem; background: var(--lavender);
+    }
+    header h1 { font-size: 2.4rem; }
+    header p.tagline { font-size: 1.15rem; opacity: 0.92; margin-top: 0.4rem; }
+    .buttons { margin-top: 1.6rem; display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 0.6rem 1.3rem; border-radius: 999px;
+      text-decoration: none; font-weight: 600;
+      background: white; color: var(--purple-dark);
+    }
+    .btn.outline { background: transparent; color: white; border: 2px solid white; }
+
+    /* Sections */
+    section { max-width: 900px; margin: 0 auto; padding: 3.5rem 1.5rem 1rem; }
+    h2 {
+      color: var(--purple-dark); font-size: 1.7rem; margin-bottom: 1.2rem;
+      display: inline-block; border-bottom: 3px solid var(--lavender);
+    }
+    .about p { margin-bottom: 0.8rem; }
+
+    /* Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.3rem; }
+    .card {
+      background: white; border: 1px solid var(--lavender-light);
+      border-radius: 14px; overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107, 79, 160, 0.08);
+      display: flex; flex-direction: column;
+    }
+    .card img {
+      width: 100%; height: 170px; object-fit: cover;
+      background: var(--lavender-light);
+    }
+    .card .body { padding: 1.1rem 1.2rem 1.3rem; flex: 1; }
+    .card h3 { color: var(--purple-dark); margin-bottom: 0.4rem; font-size: 1.1rem; }
+    .card p { font-size: 0.95rem; color: var(--text); }
+    .role { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }
+    .tags { margin-top: 0.7rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .tag {
+      background: var(--lavender-light); color: var(--purple-dark);
+      font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 999px; font-weight: 600;
+    }
+
+    /* Timeline */
+    .item { border-left: 3px solid var(--lavender); padding: 0 0 1.4rem 1.2rem; position: relative; }
+    .item::before {
+      content: ""; position: absolute; left: -8px; top: 6px;
+      width: 13px; height: 13px; border-radius: 50%; background: var(--purple);
+    }
+    .item h3 { color: var(--purple-dark); font-size: 1.05rem; }
+    .item .meta { color: var(--muted); font-size: 0.9rem; }
+
+    /* Contact */
+    .contact { text-align: center; padding-bottom: 3rem; }
+    .contact p { margin-bottom: 1.2rem; }
+    .contact .btn { background: var(--purple); color: white; }
+    .contact .btn.outline { color: var(--purple); border-color: var(--purple); background: transparent; }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem 1rem; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <!-- Put a photo named headshot.jpg in the same folder as this file -->
+    <img class="headshot" src="headshot.jpg" alt="Photo of Maryam">
+    <h1>Maryam [Last Name]</h1>
+    <p class="tagline">Computer Systems Engineering Student · ML &amp; Embedded Systems Researcher</p>
+    <div class="buttons">
+      <a class="btn" href="resume.pdf" target="_blank">View Resume</a>
+      <a class="btn outline" href="#contact">Get in Touch</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm an engineering student at Glendale Community College transferring to Arizona State University
+      to study Computer Systems Engineering. I research hybrid quantum-classical machine learning for
+      underwater mine detection with ASU's SenSIP Center, and I love building small hardware projects.
+    </p>
+    <p>
+      My interest in engineering started with my dad, who worked with electronics. I'm currently looking for
+      <strong>Spring and Summer 2027 internships</strong> in computer systems engineering, embedded systems,
+      and machine learning.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="images/sonar.jpg" alt="Sonar image with mine detections">
+        <div class="body">
+          <h3>Hybrid Quantum ML for Underwater Mine Detection</h3>
+          <p>
+            A two-stage pipeline that finds mine-like objects in synthetic aperture sonar images with YOLOv8,
+            then classifies them with a hybrid quantum-classical model (variational quantum circuit + MLP).
+            Lead author on an SPIE conference paper.
+          </p>
+          <p class="role">Role: Lead researcher · SenSIP REU, ASU · Summer 2026</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">YOLOv8</span>
+            <span class="tag">PennyLane</span><span class="tag">PyTorch</span><span class="tag">HPC (Sol)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/ascend.jpg" alt="NASA ASCEND balloon payload">
+        <div class="body">
+          <h3>NASA ASCEND Flight Data Recorder</h3>
+          <p>
+            A high-altitude balloon payload for team Aerobee Adagio that records flight data during the launch,
+            built on a SparkFun Pro Micro RP2040.
+          </p>
+          <p class="role">Role: Team member · NASA ASCEND · Fall 2026</p>
+          <div class="tags">
+            <span class="tag">RP2040</span><span class="tag">C/C++</span>
+            <span class="tag">Sensors</span><span class="tag">Embedded</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/gadgets.jpg" alt="Handheld gadgets with 3D-printed cases">
+        <div class="body">
+          <h3>Pocket Gadgets</h3>
+          <p>
+            A family of small handheld devices (a focus timer, voice recorder, Connect 4 game and camera)
+            with custom 3D-printed enclosures, built to grow my C++ and hardware skills.
+          </p>
+          <p class="role">Role: Solo project · GCC Lab · In progress</p>
+          <div class="tags">
+            <span class="tag">C++</span><span class="tag">Soldering</span>
+            <span class="tag">3D Printing</span><span class="tag">Microcontrollers</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="item">
+      <h3>Undergraduate Researcher, SenSIP REU</h3>
+      <p class="meta">Arizona State University · Summer 2026</p>
+      <p>Built a hybrid quantum-classical ML pipeline for sonar imagery; lead author on an SPIE paper and co-author on another.</p>
+    </div>
+    <div class="item">
+      <h3>Computer Science Tutor</h3>
+      <p class="meta">Glendale Community College · Feb 2026 – Present</p>
+      <p>Help students with programming concepts and debugging.</p>
+    </div>
+    <div class="item">
+      <h3>Coding Instructor</h3>
+      <p class="meta">[Organization] · [Dates]</p>
+      <p>Taught coding to kids ages 8–14.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <h3>B.S.E. Computer Systems Engineering</h3>
+      <p class="meta">Arizona State University · Starting Fall 2027</p>
+    </div>
+    <div class="item">
+      <h3>Associate in Science, Emphasis in Engineering</h3>
+      <p class="meta">Glendale Community College · Expected Dec 2026</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>I'd love to hear about internship and research opportunities.</p>
+    <div class="buttons">
+      <a class="btn" href="mailto:your.email@example.com">Email Me</a>
+      <a class="btn outline" href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn</a>
+      <a class="btn outline" href="https://github.com/your-username" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Maryam [Last Name]</footer>
+
+</body>
+</html>
